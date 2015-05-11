@@ -1,5 +1,3 @@
-# Non-pyña tool help
-
 Using pyña could introduce you to a significant set of tools. Here are some pointers so that you know where to look for help with various aspects of what you're doing.
 
 ### Keeping your pyña installation up-to-date
